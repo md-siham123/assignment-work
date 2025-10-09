@@ -27,7 +27,8 @@
     </nav>
   </header>
   <main>
-    <section class="flex items-center justify-between gap-x-10 p-10 mt-10">
+    <section class="flex flex-col-reverse md:flex-row items-center justify-between gap-x-10 p-10 mt-10">
+
       <div class="space-y-4 p-10">
         <h1 class="text-5xl font-bold leading-tight">
           <span class="text-black">ALWAYS</span>
@@ -47,12 +48,12 @@
       <h1 class="text-4xl text-center"> <span class="text-orange-500 font-bold">Our</span>
         <span class="font-bold">Plants</span>
       </h1>
-      <p class="text-gray-400 text-xl text-center mt-4">Indulge your senses with the beauty and fragrance of our fresh
+      <p class="text-gray-400 text-xl text-center lg:text-center mt-4">Indulge your senses with the beauty and fragrance of our fresh
         flower shop. From <br> classic roses to exotic blooms, we offer a wide variety of fresh.</p>
     </div>
 
     <section>
-      <div class=" grid grid-cols-4 p-15 gap-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 p-15 gap-8">
         <div>
           <img src="sample-flower-image.png" alt="">
           <h4 class="font-bold px-15 mt-4 text-xl">Lily Blossom</h4>
@@ -105,7 +106,8 @@
     </section>
 
 <section>
-  <div class="relative flex items-start justify-between gap-x-15 p-25">
+  <div class="relative flex flex-col md:flex-row items-start justify-between gap-x-15 p-25">
+
     <div class="relative">
       <img class="w-80" src="flower-store.png" alt="">
        <img src="trusted-badge.png" alt="Trusted Badge" 
@@ -113,7 +115,7 @@
 
     </div>
 
-    <div>
+    <div class=" mt-6 lg:mt-0">
       <h1 class="text-4xl font-bold">Flower & Plants <br> Lover</h1>
       <div class="text-gray-400 text-[22px]">
         <p>. Indulge your senses with the beauty and fragrance of our fresh <br>flower shop. From classic roses to
@@ -137,9 +139,9 @@
         shop. From <br> classic roses to exotic blooms, we offer a wide variety of fresh.</p>
     </div>
 
-    ```html
+   
     <section class="p-10">
-      <div class="flex items-start gap-x-10 p-10 mx-20">
+      <div class="flex flex-col md:flex-row items-start gap-y-6 md:gap-x-10 p-10 mx-20">
         <div class="space-y-5">
 
           <div class="relative">
@@ -160,8 +162,8 @@
 
         </div>
 
-        <div class="relative">
-          <img class="w-[570px] rounded-2xl" src="deal-zabo.png" alt="">
+        <div class="relative ">
+          <img class=" lg:w-[660px] rounded-2xl w-full " src="deal-zabo.png" alt="">
           <div class="absolute inset-0 flex flex-col items-center justify-center  bg-opacity-40 rounded-2xl">
             <h3 class="text-white text-2xl font-bold">25% Off | Zabo Plant</h3>
             <h4 class="text-xl text-center text-white font-bold underline mt-2">Shop Now</h4>
@@ -170,7 +172,7 @@
 
       </div>
     </section>
-    ```
+  
 
 
 
@@ -186,41 +188,45 @@
     </section>
   </main>
   <footer class="bg-white border-t border-gray-200 py-10">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
-
-      <div>
-        <img class="w-32 mb-4" src="logo.png" alt="Logo">
-        <p class="text-gray-500 text-xl">Indulge your senses with the beauty and fragrance of our fresh flower shop.
-        </p>
-      </div>
-
-
-      <div class="grid grid-cols-2 gap-8">
-        <div class="space-y-6 grid grid-cols-1 ">
-          <a href="#" class="text-gray-700">Home</a>
-          <a href="#" class="text-gray-700">About</a>
-          <a href="#" class="text-gray-700">Blog</a>
-          <a href="#" class="text-gray-700">FAQ</a>
-          <a href="#" class="text-gray-700">Contact us</a>
-        </div>
-        <div class="space-y-6 grid grid-cols-1">
-          <a href="#" class="text-gray-700">Features</a>
-          <a href="#" class="text-gray-700">Pricing</a>
-          <a href="#" class="text-gray-700">Privacy Policy</a>
-          <a href="#" class="text-gray-700">Terms of service</a>
-          <a href="#" class="text-gray-700">Help center </a>
-        </div>
-      </div>
-
-      <div class="flex  space-x-4 items-start gap-x-2">
-        <img class="w-8 h-8" src="icon-linkedin.png" alt="">
-        <img class="w-8 h-8 " src="icon-twitter.png" alt="">
-        <img class="w-8 h-8" src="icon-facebook.png" alt="">
-        <img class="w-8 h-8" src="icon-youtube.png" alt="">
-      </div>
-
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-8">
+    
+    <div>
+      <img class="w-32 mb-4" src="logo.png" alt="Logo">
+      <p class="text-gray-500 text-xl">
+        Indulge your senses with the beauty and fragrance of our fresh flower shop.
+      </p>
     </div>
-  </footer>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+      <div class="space-y-6 grid grid-cols-1">
+        <a href="#" class="text-gray-700">Home</a>
+        <a href="#" class="text-gray-700">About</a>
+        <a href="#" class="text-gray-700">Blog</a>
+        <a href="#" class="text-gray-700">FAQ</a>
+        <a href="#" class="text-gray-700">Contact us</a>
+      </div>
+
+      <div class="space-y-6 grid grid-cols-1">
+        <a href="#" class="text-gray-700">Features</a>
+        <a href="#" class="text-gray-700">Pricing</a>
+        <a href="#" class="text-gray-700">Privacy Policy</a>
+        <a href="#" class="text-gray-700">Terms of service</a>
+        <a href="#" class="text-gray-700">Help center</a>
+      </div>
+    </div>
+
+    <!-- Social icons -->
+    <div class="flex justify-center lg:justify-start space-x-4 mt-6 lg:mt-0">
+      <img class="w-8 h-8" src="icon-linkedin.png" alt="">
+      <img class="w-8 h-8" src="icon-twitter.png" alt="">
+      <img class="w-8 h-8" src="icon-facebook.png" alt="">
+      <img class="w-8 h-8" src="icon-youtube.png" alt="">
+    </div>
+
+  </div>
+</footer>
+
+
 
 </body>
 
